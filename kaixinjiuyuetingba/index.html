@@ -1,0 +1,629 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>开心九月停_九月演出活动指南_开心九月停票务信息</title>
+<meta name="description" content="开心九月停官方站点，汇集九月演出活动资讯、票务信息、观演指南与常见问题，为热爱现场的你提供便捷可靠的停靠点。">
+<meta name="keywords" content="开心九月停,九月演出,活动指南,票务信息,观演攻略">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#2f6f6a;
+  --brand-dark:#1f4b47;
+  --brand-light:#e6f2f0;
+  --accent:#e0873f;
+  --ink:#22313a;
+  --muted:#5d6f78;
+  --bg:#f7fbfa;
+  --card:#ffffff;
+  --line:#d9e6e3;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(31,75,71,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.5vw + 14px,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h1{font-size:clamp(1.8rem,4vw,2.9rem)}
+h2{font-size:clamp(1.4rem,2.6vw,2rem)}
+h3{font-size:clamp(1.05rem,1.6vw,1.25rem)}
+p{margin:0 0 1em}
+.container{width:min(1180px,92vw);margin:0 auto}
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(247,251,250,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{
+  font-weight:800;font-size:1.25rem;color:var(--brand-dark);
+  letter-spacing:.5px;display:flex;align-items:center;gap:.45rem;
+}
+.logo::before{
+  content:"";width:.7rem;height:.7rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  box-shadow:0 0 0 3px rgba(47,111,106,.15);
+}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:none;
+  border-radius:10px;padding:.5rem .85rem;font-size:1rem;cursor:pointer;
+}
+.nav-links{display:flex;gap:.3rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.nav-links a{
+  padding:.5rem .8rem;border-radius:10px;color:var(--muted);
+  font-weight:600;font-size:.95rem;transition:background .2s,color .2s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:var(--brand-light);color:var(--brand-dark);outline:none}
+.nav-links a:focus-visible{box-shadow:0 0 0 2px var(--brand)}
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(120deg,var(--brand-dark),var(--brand) 55%,#3f9a92);
+  color:#fff;padding:clamp(3rem,8vw,6rem) 0;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 80% 20%,rgba(224,135,63,.35),transparent 55%);
+  pointer-events:none;
+}
+.hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center}
+.hero h1{margin-bottom:.5em}
+.hero .tag{
+  display:inline-block;background:rgba(255,255,255,.16);
+  border:1px solid rgba(255,255,255,.35);
+  padding:.25rem .8rem;border-radius:999px;font-size:.85rem;margin-bottom:1rem;
+}
+.hero p{color:rgba(255,255,255,.9);max-width:34em}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.5rem}
+.btn{
+  display:inline-block;padding:.75rem 1.4rem;border-radius:999px;
+  font-weight:700;border:2px solid transparent;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 20px rgba(224,135,63,.35)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(224,135,63,.45)}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.6)}
+.btn-ghost:hover{background:rgba(255,255,255,.14)}
+.hero-card{
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);
+  border-radius:var(--radius);padding:1.2rem;backdrop-filter:blur(6px);
+}
+.hero-card img{border-radius:12px;margin-bottom:.8rem}
+.hero-card strong{display:block;font-size:1.05rem}
+.hero-card span{color:rgba(255,255,255,.82);font-size:.9rem}
+/* sections */
+section{padding:clamp(2.8rem,6vw,4.6rem) 0}
+.section-head{max-width:46em;margin-bottom:2.2rem}
+.section-head .eyebrow{
+  color:var(--accent);font-weight:800;letter-spacing:.12em;font-size:.8rem;text-transform:uppercase;
+}
+.section-head h2{color:var(--brand-dark)}
+.section-head p{color:var(--muted)}
+/* cards */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.4rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(31,75,71,.16);border-color:var(--brand)}
+.card .thumb{aspect-ratio:16/10;overflow:hidden;background:var(--brand-light)}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.card:hover .thumb img{transform:scale(1.06)}
+.card-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{color:var(--brand-dark);margin-bottom:.4em}
+.card-body p{color:var(--muted);font-size:.93rem;flex:1}
+.card-meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:.9rem;font-size:.85rem;color:var(--muted)}
+.tag-list{display:flex;flex-wrap:wrap;gap:.4rem}
+.tag-list span{background:var(--brand-light);color:var(--brand-dark);border-radius:999px;padding:.15rem .6rem;font-size:.75rem}
+.like-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.3rem .7rem;
+  cursor:pointer;color:var(--muted);font-size:.82rem;display:inline-flex;align-items:center;gap:.3rem;
+}
+.like-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.like-btn.liked{background:var(--brand);color:#fff;border-color:var(--brand)}
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.8rem}
+.filter-btn{
+  border:1px solid var(--line);background:#fff;color:var(--muted);
+  border-radius:999px;padding:.45rem 1rem;cursor:pointer;font-weight:600;font-size:.88rem;
+  transition:background .2s,color .2s,border-color .2s;
+}
+.filter-btn:hover{border-color:var(--brand)}
+.filter-btn.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.filter-btn:focus-visible,.like-btn:focus-visible,.btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.empty-tip{grid-column:1/-1;text-align:center;color:var(--muted);padding:2rem;background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+/* info section */
+.info-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.2rem;align-items:center}
+.info-figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.info-text h2{color:var(--brand-dark)}
+.info-text h3{color:var(--brand);margin-top:1.4rem}
+.info-text p{color:var(--muted)}
+.facts{list-style:none;padding:0;margin:1rem 0 0;display:grid;grid-template-columns:1fr 1fr;gap:.8rem}
+.facts li{background:var(--brand-light);border-radius:12px;padding:.7rem .9rem;font-size:.9rem;color:var(--brand-dark)}
+.facts strong{display:block;font-size:1.1rem;color:var(--brand-dark)}
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.2rem;counter-reset:step}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;transition:border-color .2s,transform .2s}
+.step:hover{border-color:var(--brand);transform:translateY(-4px)}
+.step::before{
+  counter-increment:step;content:counter(step,"0"counter(step));
+  display:inline-flex;align-items:center;justify-content:center;
+  width:2.2rem;height:2.2rem;border-radius:50%;background:var(--brand);color:#fff;font-weight:800;margin-bottom:.7rem;
+}
+.step h3{color:var(--brand-dark)}
+.step p{color:var(--muted);font-size:.92rem;margin:0}
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.2rem;
+  font-size:1rem;font-weight:700;color:var(--brand-dark);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:var(--brand-light)}
+.faq-q:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
+.faq-q .arrow{transition:transform .25s;color:var(--accent);font-weight:800}
+.faq-item.open .faq-q .arrow{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;color:var(--muted);padding:0 1.2rem}
+.faq-item.open .faq-a{padding-bottom:1rem}
+/* cta */
+.cta{
+  background:linear-gradient(120deg,var(--brand-dark),var(--brand));color:#fff;
+  border-radius:var(--radius);padding:clamp(1.8rem,4vw,3rem);text-align:center;
+}
+.cta h2{color:#fff}
+.cta p{color:rgba(255,255,255,.88);max-width:42em;margin:0 auto 1.4rem}
+.cta-row{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap}
+/* footer */
+.site-footer{background:#16302e;color:#cfe0dd;padding:2.6rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.site-footer h3,.site-footer strong{color:#fff}
+.site-footer p,.site-footer a{color:#a9c4c0;font-size:.92rem}
+.site-footer a:hover{color:#fff}
+.footer-links{list-style:none;padding:0;margin:0;display:grid;gap:.4rem}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#8faeaa;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+/* toast & backtop */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--brand-dark);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:99;font-size:.9rem;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.back-top{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .3s,transform .2s;z-index:60;
+}
+.back-top.show{opacity:1;pointer-events:auto}
+.back-top:hover{transform:translateY(-3px)}
+/* media */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .info-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .nav-links{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;padding:.6rem 5vw 1rem;display:none;
+    box-shadow:var(--shadow);
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{display:block;padding:.7rem .5rem}
+  .facts{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="container nav-bar">
+    <a href="#top" class="logo">开心九月停</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">菜单</button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#highlights">九月看点</a></li>
+        <li><a href="#events">活动日程</a></li>
+        <li><a href="#guide">观演指南</a></li>
+        <li><a href="#route">入场流程</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="tag">九月限定 · 现场停靠</span>
+        <h1>开心九月停：把九月的快乐停靠在现场</h1>
+        <p>开心九月停是一处为九月而生的活动停靠点。我们整理九月演出、周末市集与夜场音乐会的资讯，梳理票务与入场节奏，让每一次出行都从容、尽兴。无论你是第一次走进现场，还是年年的老观众，都能在这里找到属于自己的九月停留方式。</p>
+        <div class="hero-actions">
+          <a href="#events" class="btn btn-primary">查看九月日程</a>
+          <a href="#guide" class="btn btn-ghost">阅读观演指南</a>
+        </div>
+      </div>
+      <aside class="hero-card">
+        <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=800&q=70" alt="九月傍晚的户外演出舞台，暖色灯光下观众正在等待开场" loading="lazy" width="800" height="500">
+        <strong>九月夜晚，舞台准时亮起</strong>
+        <span>户外舞台 · 室内音乐厅 · 江畔市集，稳定开放</span>
+      </aside>
+    </div>
+  </section>
+
+  <section id="highlights">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">September Highlights</span>
+        <h2>开心九月停的四个坚持</h2>
+        <p>一个可信的九月活动停靠点，需要清晰的节奏、稳定的信息与体贴的服务。以下四个方向，是开心九月停始终在打磨的部分。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=800&q=70" alt="九月音乐节现场拥挤的人群与彩色灯光" loading="lazy" width="800" height="500"></div>
+          <div class="card-body">
+            <h3>资讯清晰</h3>
+            <p>每场九月活动的日期、开场时间、入场口与退改规则，均以统一格式呈现，避免临时变更带来的困扰。</p>
+            <div class="card-meta"><span>信息更新于 12 月</span><span>每日更新</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1459749411175-04bf5292ceea?auto=format&fit=crop&w=800&q=70" alt="室内音乐厅的座位区与散场时的人群" loading="lazy" width="800" height="500"></div>
+          <div class="card-body">
+            <h3>票务透明</h3>
+            <p>票价区间、座位区域与儿童票说明提前公示，开心九月停不做模糊表述，让购票决定建立在真实信息之上。</p>
+            <div class="card-meta"><span>价格公开</span><span>退改说明</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=800&q=70" alt="九月夜晚的市集摊位与手工艺人" loading="lazy" width="800" height="500"></div>
+          <div class="card-body">
+            <h3>路线好走</h3>
+            <p>从地铁出口、公交站到入场通道，配有简明步行指引与建议到场时间，减少排队与踩点焦虑。</p>
+            <div class="card-meta"><span>步行指引</span><span>建议到场</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="events">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Schedule</span>
+        <h2>九月活动日程与筛选</h2>
+        <p>按类型筛选，快速找到你感兴趣的九月站。喜欢的内容可以点一下收藏，我们会记住你的选择。</p>
+      </div>
+      <div class="filter-bar" role="tablist" aria-label="活动类型筛选">
+        <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">全部</button>
+        <button class="filter-btn" data-filter="music" role="tab" aria-selected="false">音乐演出</button>
+        <button class="filter-btn" data-filter="market" role="tab" aria-selected="false">夜间市集</button>
+        <button class="filter-btn" data-filter="talk" role="tab" aria-selected="false">分享沙龙</button>
+      </div>
+      <div class="cards" id="eventList">
+        <article class="card" data-type="music">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1501386761578-eac5c94b800a?auto=format&fit=crop&w=800&q=70" alt="乐队在九月露天场地上演奏吉他" loading="lazy" width="800" height="500"></div>
+          <div class="card-body">
+            <h3>江畔夜场音乐会</h3>
+            <p>秋分前后的江风最舒服，木吉他与手风琴交替登场，适合带上朋友坐在草坪边听完整场。</p>
+            <div class="tag-list"><span>音乐演出</span><span>户外</span></div>
+            <div class="card-meta">
+              <button class="like-btn" data-liked="false"><span class="heart">♥</span> <span class="count">128</span></button>
+              <button class="like-btn fav-btn" data-fav="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-type="market">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1531058020387-3be344556be6?auto=format&fit=crop&w=800&q=70" alt="九月周末夜间市集的手作摊位" loading="lazy" width="800" height="500"></div>
+          <div class="card-body">
+            <h3>城市灯火手作市集</h3>
+            <p>傍晚六点开摊，陶艺、布艺与旧书交换交错排布，逛完正好接一场夜场演出。</p>
+            <div class="tag-list"><span>夜间市集</span><span>手作</span></div>
+            <div class="card-meta">
+              <button class="like-btn" data-liked="false"><span class="heart">♥</span> <span class="count">76</span></button>
+              <button class="like-btn fav-btn" data-fav="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-type="talk">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=800&q=70" alt="分享沙龙现场观众围坐聆听主讲人" loading="lazy" width="800" height="500"></div>
+          <div class="card-body">
+            <h3>九月生活分享沙龙</h3>
+            <p>聊城市散步路线、季节饮食与小众展览，规模不大，适合愿意发言的参与者。</p>
+            <div class="tag-list"><span>分享沙龙</span><span>小规模</span></div>
+            <div class="card-meta">
+              <button class="like-btn" data-liked="false"><span class="heart">♥</span> <span class="count">54</span></button>
+              <button class="like-btn fav-btn" data-fav="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-type="music">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&w=800&q=70" alt="室内乐队在灯光下进行九月专场排练演出" loading="lazy" width="800" height="500"></div>
+          <div class="card-body">
+            <h3>小剧场独立乐队专场</h3>
+            <p>室内空间，音效细致，演出时长约九十分钟，适合想安静听完整场的朋友。</p>
+            <div class="tag-list"><span>音乐演出</span><span>室内</span></div>
+            <div class="card-meta">
+              <button class="like-btn" data-liked="false"><span class="heart">♥</span> <span class="count">91</span></button>
+              <button class="like-btn fav-btn" data-fav="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <div class="empty-tip" id="emptyTip" hidden>暂未找到该类型的九月活动，换个筛选看看。</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="container info-grid">
+      <figure class="info-figure" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=900&q=70" alt="活动现场入口处观众有序排队入场" loading="lazy" width="900" height="600">
+      </figure>
+      <div class="info-text">
+        <span class="eyebrow" style="color:var(--accent);font-weight:800;letter-spacing:.12em;font-size:.8rem">Guide</span>
+        <h2>九月观演指南：从容抵达，尽兴离开</h2>
+        <p>九月的天气最适合出门，但温差与降雨也需要提前考虑。开心九月停建议观众在开场前四十分钟抵达，留出取票、安检与找到座位的缓冲时间。</p>
+        <h3>带上这些就够</h3>
+        <p>身份证件、电子票二维码、一件薄外套和一把折叠伞，足以应付九月的夜晚。户外场地建议穿平底鞋，草坪区域容易踩出湿痕。</p>
+        <h3>关于退改</h3>
+        <p>因天气原因取消的场次，我们会第一时间在页面与短信同步通知，并按原渠道处理退款；个人原因请提前查看每场活动的退改说明，避免临场损失。</p>
+        <ul class="facts">
+          <li><strong>提前 40 分钟</strong>建议到场时间</li>
+          <li><strong>2 个入口</strong>主力入口与无障碍通道</li>
+          <li><strong>90 分钟</strong>多数专场演出时长</li>
+          <li><strong>9 月限定</strong>多数站仅在九月开放</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="route">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">How It Works</span>
+        <h2>入场流程四步走</h2>
+        <p>从查日程到散场回家，每一步都提前说清楚，是开心九月停对每一位观众的承诺。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>挑选场次</h3>
+          <p>在活动日程中结合类型、时间与同行人数筛选，确认场地与票价区间后再决定。</p>
+        </div>
+        <div class="step">
+          <h3>确认票务</h3>
+          <p>核对实名信息与退改规则，保存电子票，避免现场网络拥堵时加载失败。</p>
+        </div>
+        <div class="step">
+          <h3>规划路线</h3>
+          <p>按页面给出的步行指引前往，优先选择开通的入场口，减少绕行时间。</p>
+        </div>
+        <div class="step">
+          <h3>尽兴离场</h3>
+          <p>散场后跟随引导分批离场，夜间乘车建议提前设定好返程路线与集合点。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>关于开心九月停的常见问题</h2>
+        <p>点击问题即可展开答案，仍有疑问可通过页面底部方式反馈。</p>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">开心九月停是什么性质的活动服务？<span class="arrow">▾</span></button>
+        <div class="faq-a"><p>开心九月停是一处面向九月演出与现场活动的资讯与观演服务站点，聚合日程、票务说明、路线指引与观演建议，帮助观众更顺畅地参与九月的各类现场活动。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">九月遇到下雨，活动会取消吗？<span class="arrow">▾</span></button>
+        <div class="faq-a"><p>户外场次会依据雨量与风力综合判断，通常在小雨时照常进行并备有雨披。若需取消或改期，会在对应活动条目与通知渠道同步说明，并开放退款处理。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">带小朋友可以参加吗？<span class="arrow">▾</span></button>
+        <div class="faq-a"><p>多数夜场演出建议十二岁以上观众参加，市集与分享沙龙则对全年龄开放。每场活动的年龄提示会标注在活动卡片的标签区域，请提前查看。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">如何反馈现场问题？<span class="arrow">▾</span></button>
+        <div class="faq-a"><p>可在散场后通过页面提供的反馈入口留言，注明场次与大致时间，我们会逐一核对并回复处理结果。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="cta">
+        <h2>把九月的快乐，停在每一个现场</h2>
+        <p>无论是一场夜场音乐会，还是周末的手作市集，开心九月停都希望成为你出行前最可靠的一站。收藏喜欢的场次，我们会在日期临近时提醒你准备出发。</p>
+        <div class="cta-row">
+          <a href="#events" class="btn btn-primary">回到活动日程</a>
+          <button class="btn btn-ghost" id="shareBtn">分享此页</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <strong>开心九月停</strong>
+        <p>九月演出资讯与观演指南站点，提供可靠的活动日程、票务说明与入场路线，让每一场现场体验都有据可依。</p>
+      </div>
+      <div>
+        <strong>快速入口</strong>
+        <ul class="footer-links">
+          <li><a href="#highlights">九月看点</a></li>
+          <li><a href="#events">活动日程</a></li>
+          <li><a href="#guide">观演指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <strong>参与提示</strong>
+        <p>提前到场四十分钟，携带证件与薄外套；夜间返程请提前规划路线，注意天气变化。</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 开心九月停 · 保留所有权利</span>
+      <span>关键词：开心九月停 · 九月演出 · 观演攻略</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="back-top" id="backTop" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "开心九月停",
+  "url": "https://www.kaixinshijiu.site/",
+  "description": "开心九月停官方站点，汇集九月演出活动资讯、票务信息、观演指南与常见问题。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "开心九月停"
+  }
+}
+</script>
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // 移动端导航折叠
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // 筛选
+  var filterBtns = document.querySelectorAll('.filter-btn');
+  var cards = document.querySelectorAll('#eventList .card');
+  var emptyTip = document.getElementById('emptyTip');
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.classList.remove('active'); b.setAttribute('aria-selected','false'); });
+      btn.classList.add('active');
+      btn.setAttribute('aria-selected','true');
+      var f = btn.dataset.filter;
+      var visible = 0;
+      cards.forEach(function(card){
+        var match = (f === 'all' || card.dataset.type === f);
+        card.style.display = match ? '' : 'none';
+        if(match) visible++;
+      });
+      emptyTip.hidden = visible > 0;
+    });
+  });
+
+  // 点赞
+  document.querySelectorAll('.like-btn[data-liked]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.dataset.liked === 'true';
+      var countEl = btn.querySelector('.count');
+      var n = parseInt(countEl.textContent, 10);
+      if(liked){
+        countEl.textContent = n - 1;
+        btn.classList.remove('liked');
+        btn.dataset.liked = 'false';
+      }else{
+        countEl.textContent = n + 1;
+        btn.classList.add('liked');
+        btn.dataset.liked = 'true';
+        showToast('已点赞，感谢你的喜欢');
+      }
+    });
+  });
+
+  // 收藏
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var fav = btn.dataset.fav === 'true';
+      if(fav){
+        btn.textContent = '☆ 收藏';
+        btn.dataset.fav = 'false';
+        btn.classList.remove('liked');
+        showToast('已取消收藏');
+      }else{
+        btn.textContent = '★ 已收藏';
+        btn.dataset.fav = 'true';
+        btn.classList.add('liked');
+        showToast('已收藏该九月场次');
+      }
+    });
+  });
+
+  // FAQ 折叠
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      a.style.maxHeight = open ? a.scrollHeight + 'px' : '0px';
+    });
+  });
+
+  // 分享
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function(){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(location.href).then(function(){
+        showToast('链接已复制，欢迎分享给朋友');
+      }).catch(function(){
+        showToast('请复制地址栏链接进行分享');
+      });
+    }else{
+      showToast('请复制地址栏链接进行分享');
+    }
+  });
+
+  // 回到顶部
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    backTop.classList.toggle('show', window.scrollY > 360);
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
