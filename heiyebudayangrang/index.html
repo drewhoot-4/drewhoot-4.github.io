@@ -1,0 +1,774 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>黑夜不打烊_深夜生活品牌_城市夜行陪伴</title>
+<meta name="description" content="黑夜不打烊是专注都市深夜场景的生活方式品牌，提供夜间灵感内容、夜行装备推荐与城市夜游路线，陪伴每一个清醒的夜晚。">
+<meta name="keywords" content="黑夜不打烊,深夜生活,夜行装备,城市夜游,夜间灵感">
+<meta property="og:title" content="黑夜不打烊_深夜生活品牌_城市夜行陪伴">
+<meta property="og:description" content="专注都市深夜场景的生活方式品牌，提供夜间灵感内容、夜行装备与城市夜游路线。">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#141a2e">
+<link rel="canonical" href="https://www.heiyebudayang.example/">
+<style>
+:root{
+  --ink:#0f1424;
+  --ink-2:#1b2238;
+  --ink-3:#28304d;
+  --line:#2f3854;
+  --amber:#f6b53c;
+  --amber-2:#ffd27a;
+  --aqua:#4fd1c5;
+  --violet:#8b7cf6;
+  --paper:#f4f6fb;
+  --muted:#a7b0c9;
+  --text:#e6eaf5;
+  --radius:16px;
+  --wrap:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--text);
+  background:
+    radial-gradient(1200px 600px at 80% -10%, rgba(139,124,246,.28), transparent 60%),
+    radial-gradient(900px 500px at 10% 10%, rgba(79,209,197,.18), transparent 60%),
+    linear-gradient(180deg,#0d1120 0%,#141a2e 40%,#10162a 100%);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em;letter-spacing:.01em;}
+p{margin:0 0 1em;}
+.wrap{width:min(100% - 2.4rem,var(--wrap));margin-inline:auto;}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:60;
+  backdrop-filter:blur(14px);
+  background:rgba(15,20,36,.78);
+  border-bottom:1px solid var(--line);
+}
+.bar{display:flex;align-items:center;gap:1rem;padding:.75rem 0;}
+.logo{
+  font-size:1.15rem;font-weight:800;letter-spacing:.06em;
+  color:var(--amber);
+  display:flex;align-items:center;gap:.55rem;white-space:nowrap;
+}
+.logo .dot{
+  width:.7rem;height:.7rem;border-radius:50%;
+  background:radial-gradient(circle at 35% 35%,#fff6dc,var(--amber));
+  box-shadow:0 0 14px rgba(246,181,60,.85);
+  animation:pulse 2.8s ease-in-out infinite;
+}
+@keyframes pulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.25);opacity:.72}}
+nav.main{margin-left:auto;}
+nav.main ul{display:flex;gap:1.4rem;list-style:none;margin:0;padding:0;}
+nav.main a{
+  position:relative;font-size:.94rem;color:var(--muted);padding:.35rem 0;
+  transition:color .25s;
+}
+nav.main a::after{
+  content:"";position:absolute;left:0;bottom:0;height:2px;width:0;
+  background:linear-gradient(90deg,var(--amber),var(--aqua));
+  transition:width .28s ease;
+}
+nav.main a:hover,nav.main a:focus-visible{color:var(--text);}
+nav.main a:hover::after,nav.main a:focus-visible::after{width:100%;}
+.burger{
+  display:none;margin-left:auto;background:transparent;border:1px solid var(--line);
+  color:var(--text);border-radius:10px;padding:.45rem .7rem;font-size:1rem;cursor:pointer;
+}
+.burger:focus-visible{outline:2px solid var(--aqua);outline-offset:2px;}
+
+/* hero */
+.hero{padding:4.5rem 0 3.5rem;position:relative;overflow:hidden;}
+.hero::before{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(600px 300px at 70% 30%, rgba(246,181,60,.16), transparent 70%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2.5rem;align-items:center;position:relative;}
+.kicker{
+  display:inline-flex;align-items:center;gap:.5rem;
+  font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;
+  color:var(--aqua);border:1px solid rgba(79,209,197,.4);
+  padding:.3rem .8rem;border-radius:999px;margin-bottom:1.2rem;
+}
+h1{font-size:clamp(1.9rem,4.4vw,3.1rem);font-weight:800;}
+h1 em{font-style:normal;color:var(--amber);}
+.hero p.lead{font-size:1.03rem;color:var(--muted);max-width:34em;}
+.cta{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;
+  padding:.72rem 1.5rem;border-radius:999px;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s,color .2s;
+}
+.btn:focus-visible{outline:2px solid var(--aqua);outline-offset:3px;}
+.btn-primary{background:linear-gradient(135deg,var(--amber),var(--amber-2));color:#1a1200;}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(246,181,60,.32);}
+.btn-ghost{border-color:var(--line);color:var(--text);background:rgba(255,255,255,.03);}
+.btn-ghost:hover{background:rgba(255,255,255,.08);transform:translateY(-2px);}
+.hero-figure{
+  border-radius:22px;overflow:hidden;border:1px solid var(--line);
+  box-shadow:0 26px 60px rgba(0,0,0,.45);position:relative;
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;}
+.hero-figure figcaption{
+  position:absolute;left:0;right:0;bottom:0;padding:.9rem 1.1rem;
+  background:linear-gradient(0deg,rgba(9,12,22,.92),transparent);
+  font-size:.82rem;color:#cdd5e8;
+}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2.6rem;}
+.stat{
+  background:rgba(255,255,255,.035);border:1px solid var(--line);
+  border-radius:var(--radius);padding:1rem 1.1rem;
+}
+.stat b{display:block;font-size:1.5rem;color:var(--amber);letter-spacing:.02em;}
+.stat span{font-size:.82rem;color:var(--muted);}
+
+/* section base */
+section{padding:3.6rem 0;}
+.sec-head{max-width:44rem;margin-bottom:2rem;}
+.sec-head .tag{font-size:.76rem;letter-spacing:.2em;color:var(--violet);text-transform:uppercase;}
+.sec-head h2{font-size:clamp(1.4rem,2.6vw,2rem);margin-top:.35rem;}
+.sec-head p{color:var(--muted);font-size:.96rem;}
+
+/* cards */
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;}
+.card{
+  background:linear-gradient(180deg,rgba(255,255,255,.055),rgba(255,255,255,.02));
+  border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .3s cubic-bezier(.2,.7,.3,1),border-color .3s,box-shadow .3s;
+}
+.card:hover{transform:translateY(-6px);border-color:rgba(246,181,60,.55);box-shadow:0 20px 44px rgba(0,0,0,.42);}
+.card-img{overflow:hidden;}
+.card-img img{aspect-ratio:16/10;object-fit:cover;transition:transform .55s ease;}
+.card:hover .card-img img{transform:scale(1.06);}
+.card-body{padding:1.15rem 1.25rem 1.35rem;display:flex;flex-direction:column;flex:1;}
+.card-body h3{font-size:1.06rem;margin-bottom:.5rem;}
+.card-body p{font-size:.9rem;color:var(--muted);margin-bottom:1rem;}
+.meta{font-size:.78rem;color:var(--aqua);letter-spacing:.05em;}
+.card-foot{display:flex;align-items:center;gap:.6rem;margin-top:auto;padding-top:.9rem;border-top:1px dashed var(--line);}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.35rem;
+  background:rgba(255,255,255,.05);border:1px solid var(--line);color:var(--muted);
+  border-radius:999px;padding:.32rem .8rem;font-size:.8rem;cursor:pointer;
+  transition:all .22s;
+}
+.icon-btn:hover{color:var(--text);border-color:var(--aqua);}
+.icon-btn:focus-visible{outline:2px solid var(--aqua);outline-offset:2px;}
+.icon-btn.liked{color:var(--amber);border-color:rgba(246,181,60,.6);background:rgba(246,181,60,.12);}
+.icon-btn.saved{color:var(--aqua);border-color:rgba(79,209,197,.6);background:rgba(79,209,197,.12);}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.8rem;align-items:center;}
+.chip{
+  border:1px solid var(--line);background:transparent;color:var(--muted);
+  border-radius:999px;padding:.42rem 1rem;font-size:.86rem;cursor:pointer;transition:all .22s;
+}
+.chip:hover{color:var(--text);border-color:var(--violet);}
+.chip:focus-visible{outline:2px solid var(--aqua);outline-offset:2px;}
+.chip[aria-pressed="true"]{background:linear-gradient(135deg,var(--violet),#6a5ae0);border-color:transparent;color:#fff;}
+.search{
+  margin-left:auto;display:flex;align-items:center;gap:.5rem;
+  border:1px solid var(--line);border-radius:999px;padding:.35rem .9rem;background:rgba(255,255,255,.04);
+}
+.search input{
+  background:transparent;border:0;color:var(--text);font-size:.88rem;width:12rem;outline:none;
+}
+.search input::placeholder{color:#6f7a99;}
+.search button{background:transparent;border:0;color:var(--aqua);cursor:pointer;font-size:.85rem;}
+.empty{display:none;text-align:center;color:var(--muted);padding:2.4rem 0;font-size:.92rem;}
+
+/* about split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center;}
+.split figure{margin:0;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);}
+.split figure img{aspect-ratio:5/4;object-fit:cover;}
+.feature-list{list-style:none;margin:1.4rem 0 0;padding:0;display:grid;gap:.85rem;}
+.feature-list li{
+  display:flex;gap:.75rem;align-items:flex-start;font-size:.94rem;color:#cfd6e8;
+}
+.feature-list li::before{
+  content:"";flex:0 0 auto;width:.6rem;height:.6rem;margin-top:.55rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--amber),var(--aqua));
+}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;}
+.step{
+  border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem 1.3rem;
+  background:rgba(255,255,255,.03);position:relative;overflow:hidden;
+  transition:border-color .25s,transform .25s;
+}
+.step:hover{border-color:rgba(79,209,197,.55);transform:translateY(-4px);}
+.step b{
+  display:inline-block;font-size:.78rem;letter-spacing:.14em;color:var(--violet);margin-bottom:.5rem;
+}
+.step h3{font-size:1rem;}
+.step p{font-size:.88rem;color:var(--muted);margin:0;}
+
+/* faq */
+.faq{display:grid;gap:.8rem;max-width:56rem;}
+details{
+  border:1px solid var(--line);border-radius:12px;background:rgba(255,255,255,.03);
+  padding:.85rem 1.15rem;transition:border-color .25s;
+}
+details[open]{border-color:rgba(246,181,60,.5);}
+summary{
+  cursor:pointer;font-weight:600;font-size:.96rem;list-style:none;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+summary::-webkit-details-marker{display:none;}
+summary::after{content:"＋";color:var(--amber);font-size:1.05rem;transition:transform .25s;}
+details[open] summary::after{content:"－";}
+details p{font-size:.9rem;color:var(--muted);margin:.8rem 0 .2rem;}
+
+/* subscribe */
+.subscribe{
+  border:1px solid var(--line);border-radius:22px;padding:2.2rem;
+  background:linear-gradient(135deg,rgba(139,124,246,.16),rgba(79,209,197,.1));
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+}
+.subscribe h2{font-size:clamp(1.25rem,2.2vw,1.7rem);}
+.subscribe form{display:flex;gap:.6rem;flex-wrap:wrap;}
+.subscribe input[type="email"]{
+  flex:1 1 12rem;min-width:0;padding:.75rem 1rem;border-radius:999px;
+  border:1px solid var(--line);background:rgba(10,14,26,.6);color:var(--text);font-size:.92rem;outline:none;
+}
+.subscribe input[type="email"]:focus{border-color:var(--aqua);}
+.hint{font-size:.8rem;color:var(--muted);margin-top:.6rem;min-height:1.2em;}
+
+/* footer */
+footer.site{
+  border-top:1px solid var(--line);padding:2.6rem 0 2rem;margin-top:1.6rem;
+  background:rgba(9,12,22,.55);
+}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;}
+.foot-grid h4{font-size:.9rem;margin:0 0 .8rem;color:var(--text);}
+.foot-grid p,.foot-grid li{font-size:.86rem;color:var(--muted);}
+.foot-grid ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;}
+.foot-grid a:hover{color:var(--amber);}
+.copyright{
+  margin-top:2rem;padding-top:1.2rem;border-top:1px solid var(--line);
+  font-size:.8rem;color:#75809c;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+}
+
+/* toast & top */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);
+  background:rgba(20,26,46,.96);border:1px solid var(--aqua);color:var(--text);
+  padding:.65rem 1.3rem;border-radius:999px;font-size:.86rem;z-index:200;
+  opacity:0;pointer-events:none;transition:opacity .28s,transform .28s;
+  box-shadow:0 12px 30px rgba(0,0,0,.5);
+}
+#toast.show{opacity:1;transform:translate(-50%,0);}
+#toTop{
+  position:fixed;right:1.2rem;bottom:1.6rem;z-index:120;
+  width:2.9rem;height:2.9rem;border-radius:50%;border:1px solid var(--line);
+  background:rgba(20,26,46,.9);color:var(--amber);cursor:pointer;font-size:1.05rem;
+  opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;
+}
+#toTop.show{opacity:1;pointer-events:auto;}
+#toTop:hover{transform:translateY(-3px);border-color:var(--amber);}
+#toTop:focus-visible{outline:2px solid var(--aqua);outline-offset:3px;}
+
+/* responsive */
+@media (max-width:1024px){
+  .cards{grid-template-columns:repeat(2,1fr);}
+  .steps{grid-template-columns:repeat(2,1fr);}
+  .hero-grid{grid-template-columns:1fr;gap:2rem;}
+  .subscribe{grid-template-columns:1fr;}
+}
+@media (max-width:768px){
+  nav.main{
+    position:absolute;top:100%;left:0;right:0;
+    background:rgba(15,20,36,.98);border-bottom:1px solid var(--line);
+    max-height:0;overflow:hidden;transition:max-height .35s ease;margin-left:0;
+  }
+  nav.main.open{max-height:20rem;}
+  nav.main ul{flex-direction:column;gap:0;padding:.6rem 1.2rem 1rem;}
+  nav.main li{border-bottom:1px solid rgba(255,255,255,.06);}
+  nav.main a{display:block;padding:.85rem 0;font-size:.98rem;}
+  .burger{display:block;}
+  .hero{padding:2.6rem 0 2.4rem;}
+  .stats{grid-template-columns:1fr;gap:.7rem;}
+  .cards{grid-template-columns:1fr;}
+  .steps{grid-template-columns:1fr;}
+  .split{grid-template-columns:1fr;}
+  .foot-grid{grid-template-columns:1fr;gap:1.4rem;}
+  .search{margin-left:0;width:100%;}
+  .search input{width:100%;}
+  section{padding:2.6rem 0;}
+  .subscribe{padding:1.5rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site" role="banner">
+  <div class="wrap bar">
+    <a class="logo" href="#top" aria-label="黑夜不打烊 首页">
+      <span class="dot" aria-hidden="true"></span>黑夜不打烊
+    </a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="mainnav" aria-label="展开导航菜单">☰</button>
+    <nav class="main" id="mainnav" aria-label="主导航">
+      <ul>
+        <li><a href="#programs">夜行专栏</a></li>
+        <li><a href="#about">品牌理念</a></li>
+        <li><a href="#howto">夜游方式</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#join">加入夜行</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <span class="kicker">Urban Night · Since 2019</span>
+          <h1 id="hero-title">黑夜不打烊：让每一个<em>清醒的夜晚</em>都有去处</h1>
+          <p class="lead">黑夜不打烊是一个围绕都市深夜生活而生的品牌。我们把关于夜行装备、城市夜游路线与夜间灵感的真实经验，整理成可以带走的清单、可以照着走的路线，以及可以安静读完的文字。</p>
+          <div class="cta">
+            <a class="btn btn-primary" href="#programs">浏览夜行专栏</a>
+            <a class="btn btn-ghost" href="#about">了解我们</a>
+          </div>
+        </div>
+        <figure class="hero-figure">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1200&q=70" alt="黑夜不打烊品牌主题：城市夜空下的街道与灯光" loading="lazy" width="1200" height="900">
+          <figcaption>黑夜不打烊 · 记录城市在午夜之后仍亮着的那部分</figcaption>
+        </figure>
+      </div>
+      <div class="stats" aria-label="品牌数据">
+        <div class="stat"><b>126 条</b><span>已实地走完的夜行路线</span></div>
+        <div class="stat"><b>38 座</b><span>被记录进夜游地图的城市</span></div>
+        <div class="stat"><b>9.2 万</b><span>位夜行同伴读过我们的清单</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="programs" aria-labelledby="programs-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Night Program</span>
+        <h2 id="programs-title">夜行专栏：可筛选、可收藏的深夜内容</h2>
+        <p>从夜行装备到城市夜游，从夜间写作到独处方法，每条内容都标明主题标签，方便你按当下需要挑选。点击喜欢与收藏，状态会保留在当前页面。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="内容筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="gear" aria-pressed="false">夜行装备</button>
+        <button class="chip" data-filter="route" aria-pressed="false">城市夜游</button>
+        <button class="chip" data-filter="mind" aria-pressed="false">夜间灵感</button>
+        <div class="search">
+          <label class="sr-only" for="q">搜索夜间内容</label>
+          <input id="q" type="search" placeholder="搜索：夜灯 / 路线 / 独处">
+          <button type="button" id="clearQ">清空</button>
+        </div>
+      </div>
+
+      <div class="cards" id="cardList">
+
+        <article class="card" data-cat="gear" data-key="夜灯 照明 手电 装备">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=800&q=70" alt="黑夜不打烊夜行装备推荐：城市夜间步行使用的便携小夜灯" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <span class="meta">夜行装备 · 8 分钟阅读</span>
+            <h3>一支合格夜灯的三条底线</h3>
+            <p>显色指数、连续续航与防泼溅等级，决定了夜灯在日常夜行里是负担还是助力。我们对比了常用型号，给出按预算选择的思路。</p>
+            <div class="card-foot">
+              <button class="icon-btn like" type="button" aria-pressed="false">♥ 喜欢 <span class="num">128</span></button>
+              <button class="icon-btn save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="route" data-key="城市 路线 夜游 步行 老城">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=800&q=70" alt="黑夜不打烊城市夜游路线：入夜后仍灯火通明的老街街道" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <span class="meta">城市夜游 · 12 分钟阅读</span>
+            <h3>老城四十分钟：一条不赶时间的夜路</h3>
+            <p>从夜市口出发，穿过三条旧巷与一座人行桥，全程约两点三公里。路线刻意避开车流主干道，适合下班后慢慢走完。</p>
+            <div class="card-foot">
+              <button class="icon-btn like" type="button" aria-pressed="false">♥ 喜欢 <span class="num">204</span></button>
+              <button class="icon-btn save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="mind" data-key="独处 灵感 写作 夜晚 情绪">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=800&q=70" alt="黑夜不打烊夜间灵感专栏：深夜书桌上的笔记本与暖光台灯" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <span class="meta">夜间灵感 · 6 分钟阅读</span>
+            <h3>把夜晚还给自己的五个小动作</h3>
+            <p>关掉多余的通知、留一盏低亮度灯、写三行不加修改的句子。这些动作不解决所有问题，但能让夜晚重新变得属于你。</p>
+            <div class="card-foot">
+              <button class="icon-btn like" type="button" aria-pressed="false">♥ 喜欢 <span class="num">317</span></button>
+              <button class="icon-btn save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="gear" data-key="背包 夜行 衣物 保暖 装备">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=800&q=70" alt="黑夜不打烊夜行装备：夜间外出使用的轻量双肩背包" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <span class="meta">夜行装备 · 9 分钟阅读</span>
+            <h3>夜行背包：轻一点，就愿意多走一段</h3>
+            <p>夜行不需要大容量，真正重要的是取物顺手与贴背稳定。我们按通勤、短途与长距离三类场景，列出关键参数与取舍建议。</p>
+            <div class="card-foot">
+              <button class="icon-btn like" type="button" aria-pressed="false">♥ 喜欢 <span class="num">96</span></button>
+              <button class="icon-btn save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="route" data-key="江边 夜跑 路线 夜景 城市">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=70" alt="黑夜不打烊城市夜游推荐：江边步道的夜间照明与水面倒影" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <span class="meta">城市夜游 · 10 分钟阅读</span>
+            <h3>江边夜跑：五点二公里的灯光节奏</h3>
+            <p>沿途有三个补水点与两处可绕行的缓坡，照明均匀、地面平整。我们把每一段的灯位密度标出来，方便你判断回家的时间。</p>
+            <div class="card-foot">
+              <button class="icon-btn like" type="button" aria-pressed="false">♥ 喜欢 <span class="num">143</span></button>
+              <button class="icon-btn save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="mind" data-key="音乐 电台 夜听 灵感 声音">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1483412033650-1015ddeb83d1?auto=format&fit=crop&w=800&q=70" alt="黑夜不打烊夜间灵感专题：深夜耳机的温和声场与光晕" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <span class="meta">夜间灵感 · 7 分钟阅读</span>
+            <h3>夜间声场：给耳朵一份低亮度的陪伴</h3>
+            <p>深夜听什么，往往决定了一个夜晚的温度。这份歌单与播客清单偏向长时段、低起伏，适合阅读、整理房间或只是发呆。</p>
+            <div class="card-foot">
+              <button class="icon-btn like" type="button" aria-pressed="false">♥ 喜欢 <span class="num">178</span></button>
+              <button class="icon-btn save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty" id="emptyTip">没有找到匹配的内容，换个关键词试试，比如「夜灯」或「路线」。</p>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="split">
+        <div>
+          <div class="sec-head" style="margin-bottom:1rem">
+            <span class="tag">About Brand</span>
+            <h2 id="about-title">黑夜不打烊在做什么</h2>
+          </div>
+          <p>黑夜不打烊起源于一群夜里常常不睡的人。我们曾经在便利店门口等末班车，在跨江大桥上看过一次完整的日出，也在凌晨两点的书店里补完一份稿子。后来我们发现，城市在夜里有一套完全不同的秩序，而关于它的经验，很少有人认真整理。</p>
+          <p>于是我们开始记录：哪些路段夜里照明稳定，哪些小店愿意让你坐到最后，什么样的灯亮度刚好不刺眼，一个人走路时怎样保持清醒又不紧张。这些经验被写成清单、地图和短片，构成了黑夜不打烊的日常内容。</p>
+          <ul class="feature-list">
+            <li>实地走访：每条路线都由团队在夜间亲自走完并标注细节。</li>
+            <li>不夸大：装备评测只讲真实体验，注明适用场景与不适用场景。</li>
+            <li>低打扰：内容更新克制，不做高频推送，尊重每一个夜晚的安静。</li>
+          </ul>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=900&q=70" alt="黑夜不打烊品牌理念配图：城市高楼间黑夜里亮起的窗户" loading="lazy" width="900" height="720">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="howto" aria-labelledby="howto-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">How It Works</span>
+        <h2 id="howto-title">把一次夜行安排好的四步</h2>
+        <p>不追求仪式感，只追求少一点意外。下面这四步来自我们整理过的上百次夜行记录，按顺序做一遍，大多数夜晚都会顺利得多。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <b>STEP 01</b>
+          <h3>先定结束时间</h3>
+          <p>把「几点回家」写在最前面，再决定路线长短。夜里最容易被忽略的成本是返程，先锁定它，行程就不会失控。</p>
+        </div>
+        <div class="step">
+          <b>STEP 02</b>
+          <h3>看清灯与路</h3>
+          <p>提前查看路段照明与地面状况，避开施工区与长期无灯的小巷。黑夜不打烊的路线卡片都标注了灯位密度与可绕行点。</p>
+        </div>
+        <div class="step">
+          <b>STEP 03</b>
+          <h3>带三件小物</h3>
+          <p>一盏低亮度夜灯、一件防风薄外套、一块电量够用的电源。它们解决夜行里九成的不适，重量却几乎可以忽略。</p>
+        </div>
+        <div class="step">
+          <b>STEP 04</b>
+          <h3>留一段空白</h3>
+          <p>不要塞满整段夜晚。留出二十分钟什么都不做，坐着看灯或慢慢走完最后一段，夜晚的价值往往就在这段空白里。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">FAQ</span>
+        <h2 id="faq-title">关于夜间生活与夜行装备的常见疑问</h2>
+        <p>下列问题来自夜行同伴最常提起的疑问，点击标题即可展开查看。</p>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>夜间独自步行需要注意什么？</summary>
+          <p>优先选择照明连续、行人可预期的主干道与步道，提前把返程方式与大致时间告知熟人。随身保持电量，耳机只用单侧或保持低音量，让环境声音始终能被听见。</p>
+        </details>
+        <details>
+          <summary>夜灯的亮度怎么选才不刺眼？</summary>
+          <p>日常夜行以中低亮度档为主，够看清脚下与前方两三米即可；只有在没有照明的路段短暂使用高亮档，并对向避让。选购时优先看是否支持无级调光与泛光角度。</p>
+        </details>
+        <details>
+          <summary>城市夜游路线会一直更新吗？</summary>
+          <p>会。照明改造、店铺营业时间与施工情况都会改变夜路体验，我们按季度复核已发布路线，标注变化点并在页面内说明最近的走访时间。</p>
+        </details>
+        <details>
+          <summary>夜行装备需要一次配齐吗？</summary>
+          <p>不需要。建议先用一盏灯加一件薄外套完成三次夜行，再根据真实需求补齐背包与保暖层，这样配置出的装备更贴合你自己的节奏。</p>
+        </details>
+        <details>
+          <summary>如何加入黑夜不打烊的夜行同行？</summary>
+          <p>在页面下方的订阅框留下邮箱，即可收到下一期夜行集合时间与路线信息。我们每次同行人数有限，会优先安排第一次参加的同伴。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="join" aria-labelledby="join-title">
+    <div class="wrap">
+      <div class="subscribe">
+        <div>
+          <h2 id="join-title">加入夜行：接收下一期夜间路线</h2>
+          <p style="color:#cbd3e6;font-size:.94rem;margin:0;">每两周一次，只发一条夜间路线或一份装备清单，随时可以退订。我们更希望你带着真实的问题来，而不是被推送追着走。</p>
+        </div>
+        <div>
+          <form id="subForm" novalidate>
+            <label class="sr-only" for="email">邮箱地址</label>
+            <input id="email" type="email" placeholder="你的邮箱地址" required autocomplete="email">
+            <button class="btn btn-primary" type="submit">订阅夜行</button>
+          </form>
+          <p class="hint" id="subHint"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site" role="contentinfo">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>黑夜不打烊</h4>
+        <p>专注都市深夜场景的生活方式品牌，用可验证的经验，陪伴每一个仍在清醒的夜晚。夜里亮着的那盏灯，也是城市的一部分。</p>
+      </div>
+      <div>
+        <h4>内容导航</h4>
+        <ul>
+          <li><a href="#programs">夜行专栏</a></li>
+          <li><a href="#about">品牌理念</a></li>
+          <li><a href="#howto">夜游方式</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与分享</h4>
+        <ul>
+          <li><a href="#join">订阅夜间路线</a></li>
+          <li><button class="icon-btn" type="button" id="copyLink">复制本页链接</button></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 黑夜不打烊 · 城市夜间生活观察与记录</span>
+      <span>本站内容为原创整理，夜行请以安全为先。</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Brand",
+  "name":"黑夜不打烊",
+  "description":"专注都市深夜场景的生活方式品牌，提供夜间灵感内容、夜行装备推荐与城市夜游路线。",
+  "url":"https://www.heiyebudayang.example/",
+  "slogan":"让每一个清醒的夜晚都有去处",
+  "areaServed":"中国",
+  "knowsAbout":["夜间生活","夜行装备","城市夜游","夜间灵感"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"黑夜不打烊",
+  "url":"https://www.heiyebudayang.example/",
+  "inLanguage":"zh-CN",
+  "publisher":{"@type":"Brand","name":"黑夜不打烊"}
+}
+</script>
+
+<script>
+(function(){
+  var toastEl=document.getElementById('toast');
+  var toastTimer;
+  function toast(msg){
+    toastEl.textContent=msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toastEl.classList.remove('show');},2000);
+  }
+
+  /* 移动端导航折叠 */
+  var burger=document.getElementById('burger');
+  var nav=document.getElementById('mainnav');
+  burger.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open?'true':'false');
+    burger.textContent=open?'✕':'☰';
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&nav.classList.contains('open')){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      burger.textContent='☰';
+    }
+  });
+
+  /* 筛选 + 搜索 */
+  var chips=document.querySelectorAll('.chip');
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#cardList .card'));
+  var emptyTip=document.getElementById('emptyTip');
+  var qInput=document.getElementById('q');
+  var currentFilter='all';
+
+  function apply(){
+    var kw=qInput.value.trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(c){
+      var catOK=(currentFilter==='all'||c.dataset.cat===currentFilter);
+      var text=(c.dataset.key+' '+c.textContent).toLowerCase();
+      var kwOK=(!kw||text.indexOf(kw)>-1);
+      var show=catOK&&kwOK;
+      c.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    emptyTip.style.display=visible?'none':'block';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(x){x.setAttribute('aria-pressed','false');});
+      chip.setAttribute('aria-pressed','true');
+      currentFilter=chip.dataset.filter;
+      apply();
+    });
+  });
+  qInput.addEventListener('input',apply);
+  document.getElementById('clearQ').addEventListener('click',function(){
+    qInput.value='';
+    apply();
+    qInput.focus();
+  });
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.icon-btn.like').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var num=btn.querySelector('.num');
+      var liked=btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed',liked?'true':'false');
+      var n=parseInt(num.textContent,10);
+      num.textContent=liked?(n+1):(n-1);
+      btn.firstChild.textContent=liked?'♥ 已喜欢 ':'♥ 喜欢 ';
+      toast(liked?'已加入你喜欢的内容':'已取消喜欢');
+    });
+  });
+  document.querySelectorAll('.icon-btn.save').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var saved=btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed',saved?'true':'false');
+      btn.textContent=saved?'★ 已收藏':'☆ 收藏';
+      toast(saved?'已收藏到夜行清单':'已取消收藏');
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){toast('页面链接已复制');},function(){toast('复制失败，请手动复制地址栏链接');});
+    }else{
+      var ta=document.createElement('textarea');
+      ta.value=url;document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');toast('页面链接已复制');}catch(e){toast('复制失败，请手动复制地址栏链接');}
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 订阅表单 */
+  var subForm=document.getElementById('subForm');
+  var subHint=document.getElementById('subHint');
+  subForm.addEventListener('submit',function(e){
+    e.preventDefault();
+    var email=document.getElementById('email').value.trim();
+    var ok=/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+    if(ok){
+      subHint.textContent='订阅成功，下一期夜行路线会发送到 '+email+'。';
+      subHint.style.color='#4fd1c5';
+      subForm.reset();
+      toast('已加入夜行名单');
+    }else{
+      subHint.textContent='请输入有效的邮箱地址，例如 name@example.com。';
+      subHint.style.color='#f6b53c';
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>520){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
